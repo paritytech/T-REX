@@ -20,7 +20,7 @@
     "bignumber.js": "^9.3.1",
     "dotenv": "^16.6.1",
     "fastify": "^5.6.0",
-    "viem": "^2.37.5",
+    "viem": "^2.58.10",
     "zod": "^4.1.8"
   },
   "devDependencies": {
